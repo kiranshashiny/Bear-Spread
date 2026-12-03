@@ -1,4 +1,28 @@
 
+## Bull Call spread : 
+
+Used when I see it bullish.
+
+Buy a lower strike and ( long ) 
+
+Sell a higher strike ( short) on same expiration date.
+
+<img width="696" height="328" alt="image" src="https://github.com/user-attachments/assets/dff5e039-909e-4834-9d01-a06776fddcde" />
+
+<img width="684" height="317" alt="image" src="https://github.com/user-attachments/assets/1311eff3-0da9-4450-b03d-b9519de91c2d" />
+
+
+## Over
+
+
+
+
+
+
+
+
+
+
 1. In Options Trading
 
     Bull Spread: Designed to profit when the underlying asset goes up (e.g., Bull Call Spread or Bull Put Spread). You buy an option at a lower strike and sell an option at a higher strike.
